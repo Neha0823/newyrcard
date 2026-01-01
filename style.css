@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+background: linear-gradient(
+  120deg,
+  #2b1b12,
+  #3a2418,
+  #4a2c1f
+);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* CONFETTI CANVAS */
+#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 28px 22px;
+  border-radius: 16px;
+  text-align: center;
+  width: 90%;
+  max-width: 360px;
+  margin: auto;
+  backdrop-filter: blur(10px);
+}
+
+/* TEXT */
+h1 {
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  opacity: 0.85;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #ffd700;
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* MESSAGE */
+.hidden {
+  display: none;
+}
+
+#message {
+  margin-top: 18px;
+  font-size: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+/* NEW YEAR BANNER */
+/* IMAGE BANNER */
+.banner {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  pointer-events: none; /* confetti & clicks unaffected */
+}
+
+.banner img {
+  width: min(300vw, 400px); /* LONGER banner */
+  height: auto;
+  display: block;
+}
+
+
+/* Mobile adjustment */
+@media (max-width: 480px) {
+  .banner img {
+    width: 95vw;
+  }
+}
+/* CAT GIF AT BOTTOM */
+.cat {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  pointer-events: none; /* doesn’t block clicks */
+}
+
+.cat img {
+  width: 220px;
+  max-width: 50vw;
+  height: auto;
+}
+
+/* Mobile adjustment */
+@media (max-width: 480px) {
+  .cat img {
+    width: 90px;
+  }
+}
+
